@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Almalyk Health Predict — Демо</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="container">
+    <div class="header">
+      <div>
+        <h1>Almalyk Health Predict — демо</h1>
+        <p class="muted">Вариант A: статический сайт (HTML/CSS/JS) на JSON-данных, выгруженных из SQLite.</p>
+      </div>
+
+      <div class="controls">
+        <label class="control">
+          <span>Заболевание</span>
+          <select id="disease">
+            <option value="orvi">ОРВИ/Грипп</option>
+            <option value="gi">Кишечные инфекции</option>
+            <option value="asthma">Астма/Бронхит</option>
+          </select>
+        </label>
+        <button id="reload" type="button">Обновить</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container grid">
+    <section class="card">
+      <div class="card-title">
+        <h2>Динамика 2021–2026</h2>
+        <span id="subtitle" class="pill">ОРВИ/Грипп</span>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas id="chart" aria-label="График" role="img"></canvas>
+      </div>
+
+      <div class="legend">
+        <span class="dot fact"></span><span>Факт</span>
+        <span class="dot pred"></span><span>Прогноз 2026</span>
+      </div>
+
+      <p class="muted small">
+        На оси X много точек (72 месяца), поэтому мы ограничиваем число подписей, чтобы не было “забора”.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="card-title">
+        <h2>ТОП-5 районов (2026)</h2>
+        <span class="pill">рейтинг</span>
+      </div>
+      <div id="ranking" class="list"></div>
+    </section>
+
+    <section class="card full">
+      <div class="card-title">
+        <h2>Рост / снижение: 2026 (прогноз) vs 2025 (факт)</h2>
+        <span class="pill">%</span>
+      </div>
+
+      <div class="table-wrap">
+        <table id="growth">
+          <thead>
+            <tr>
+              <th>Район</th>
+              <th>2025</th>
+              <th>2026</th>
+              <th>% изменение</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card full">
+      <div class="card-title">
+        <h2>Управленческие решения</h2>
+        <span class="pill">авто</span>
+      </div>
+      <div id="decisions" class="decisions"></div>
+      <p class="muted small">
+        Рекомендации формируются автоматически из: лидеров рейтинга + районов с максимальным ростом.
+      </p>
+    </section>
+  </main>
+
+  <footer class="container footer muted small">
+    © Демо-проект для конкурса Mirzo Ulug'bek vorislari — город Алмалык
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

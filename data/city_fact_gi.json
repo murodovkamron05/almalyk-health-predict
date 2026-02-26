@@ -1,0 +1,362 @@
+[
+  {
+    "year": 2021,
+    "month": 1,
+    "fact": 299
+  },
+  {
+    "year": 2021,
+    "month": 2,
+    "fact": 274
+  },
+  {
+    "year": 2021,
+    "month": 3,
+    "fact": 323
+  },
+  {
+    "year": 2021,
+    "month": 4,
+    "fact": 366
+  },
+  {
+    "year": 2021,
+    "month": 5,
+    "fact": 456
+  },
+  {
+    "year": 2021,
+    "month": 6,
+    "fact": 842
+  },
+  {
+    "year": 2021,
+    "month": 7,
+    "fact": 1054
+  },
+  {
+    "year": 2021,
+    "month": 8,
+    "fact": 1019
+  },
+  {
+    "year": 2021,
+    "month": 9,
+    "fact": 700
+  },
+  {
+    "year": 2021,
+    "month": 10,
+    "fact": 449
+  },
+  {
+    "year": 2021,
+    "month": 11,
+    "fact": 347
+  },
+  {
+    "year": 2021,
+    "month": 12,
+    "fact": 287
+  },
+  {
+    "year": 2022,
+    "month": 1,
+    "fact": 267
+  },
+  {
+    "year": 2022,
+    "month": 2,
+    "fact": 304
+  },
+  {
+    "year": 2022,
+    "month": 3,
+    "fact": 338
+  },
+  {
+    "year": 2022,
+    "month": 4,
+    "fact": 387
+  },
+  {
+    "year": 2022,
+    "month": 5,
+    "fact": 440
+  },
+  {
+    "year": 2022,
+    "month": 6,
+    "fact": 824
+  },
+  {
+    "year": 2022,
+    "month": 7,
+    "fact": 1028
+  },
+  {
+    "year": 2022,
+    "month": 8,
+    "fact": 972
+  },
+  {
+    "year": 2022,
+    "month": 9,
+    "fact": 707
+  },
+  {
+    "year": 2022,
+    "month": 10,
+    "fact": 388
+  },
+  {
+    "year": 2022,
+    "month": 11,
+    "fact": 317
+  },
+  {
+    "year": 2022,
+    "month": 12,
+    "fact": 304
+  },
+  {
+    "year": 2023,
+    "month": 1,
+    "fact": 298
+  },
+  {
+    "year": 2023,
+    "month": 2,
+    "fact": 289
+  },
+  {
+    "year": 2023,
+    "month": 3,
+    "fact": 315
+  },
+  {
+    "year": 2023,
+    "month": 4,
+    "fact": 347
+  },
+  {
+    "year": 2023,
+    "month": 5,
+    "fact": 468
+  },
+  {
+    "year": 2023,
+    "month": 6,
+    "fact": 826
+  },
+  {
+    "year": 2023,
+    "month": 7,
+    "fact": 1012
+  },
+  {
+    "year": 2023,
+    "month": 8,
+    "fact": 932
+  },
+  {
+    "year": 2023,
+    "month": 9,
+    "fact": 714
+  },
+  {
+    "year": 2023,
+    "month": 10,
+    "fact": 457
+  },
+  {
+    "year": 2023,
+    "month": 11,
+    "fact": 363
+  },
+  {
+    "year": 2023,
+    "month": 12,
+    "fact": 307
+  },
+  {
+    "year": 2024,
+    "month": 1,
+    "fact": 289
+  },
+  {
+    "year": 2024,
+    "month": 2,
+    "fact": 311
+  },
+  {
+    "year": 2024,
+    "month": 3,
+    "fact": 316
+  },
+  {
+    "year": 2024,
+    "month": 4,
+    "fact": 362
+  },
+  {
+    "year": 2024,
+    "month": 5,
+    "fact": 467
+  },
+  {
+    "year": 2024,
+    "month": 6,
+    "fact": 822
+  },
+  {
+    "year": 2024,
+    "month": 7,
+    "fact": 1054
+  },
+  {
+    "year": 2024,
+    "month": 8,
+    "fact": 939
+  },
+  {
+    "year": 2024,
+    "month": 9,
+    "fact": 727
+  },
+  {
+    "year": 2024,
+    "month": 10,
+    "fact": 439
+  },
+  {
+    "year": 2024,
+    "month": 11,
+    "fact": 325
+  },
+  {
+    "year": 2024,
+    "month": 12,
+    "fact": 317
+  },
+  {
+    "year": 2025,
+    "month": 1,
+    "fact": 314
+  },
+  {
+    "year": 2025,
+    "month": 2,
+    "fact": 308
+  },
+  {
+    "year": 2025,
+    "month": 3,
+    "fact": 334
+  },
+  {
+    "year": 2025,
+    "month": 4,
+    "fact": 395
+  },
+  {
+    "year": 2025,
+    "month": 5,
+    "fact": 480
+  },
+  {
+    "year": 2025,
+    "month": 6,
+    "fact": 881
+  },
+  {
+    "year": 2025,
+    "month": 7,
+    "fact": 1082
+  },
+  {
+    "year": 2025,
+    "month": 8,
+    "fact": 1050
+  },
+  {
+    "year": 2025,
+    "month": 9,
+    "fact": 760
+  },
+  {
+    "year": 2025,
+    "month": 10,
+    "fact": 463
+  },
+  {
+    "year": 2025,
+    "month": 11,
+    "fact": 352
+  },
+  {
+    "year": 2025,
+    "month": 12,
+    "fact": 343
+  },
+  {
+    "year": 2026,
+    "month": 1,
+    "fact": 299
+  },
+  {
+    "year": 2026,
+    "month": 2,
+    "fact": 307
+  },
+  {
+    "year": 2026,
+    "month": 3,
+    "fact": 337
+  },
+  {
+    "year": 2026,
+    "month": 4,
+    "fact": 361
+  },
+  {
+    "year": 2026,
+    "month": 5,
+    "fact": 478
+  },
+  {
+    "year": 2026,
+    "month": 6,
+    "fact": 850
+  },
+  {
+    "year": 2026,
+    "month": 7,
+    "fact": 1019
+  },
+  {
+    "year": 2026,
+    "month": 8,
+    "fact": 1020
+  },
+  {
+    "year": 2026,
+    "month": 9,
+    "fact": 767
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "fact": 453
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "fact": 347
+  },
+  {
+    "year": 2026,
+    "month": 12,
+    "fact": 330
+  }
+]

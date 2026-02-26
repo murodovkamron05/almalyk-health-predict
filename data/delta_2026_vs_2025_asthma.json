@@ -1,0 +1,80 @@
+[
+  {
+    "district_name": "Телеграф",
+    "y2025": 445,
+    "y2026": 505,
+    "pct_change": 13.48
+  },
+  {
+    "district_name": "Интернат",
+    "y2025": 254,
+    "y2026": 269,
+    "pct_change": 5.91
+  },
+  {
+    "district_name": "67 район",
+    "y2025": 709,
+    "y2026": 746,
+    "pct_change": 5.22
+  },
+  {
+    "district_name": "Радуга",
+    "y2025": 635,
+    "y2026": 666,
+    "pct_change": 4.88
+  },
+  {
+    "district_name": "5/3",
+    "y2025": 764,
+    "y2026": 800,
+    "pct_change": 4.71
+  },
+  {
+    "district_name": "Цилина",
+    "y2025": 552,
+    "y2026": 574,
+    "pct_change": 3.99
+  },
+  {
+    "district_name": "Айдын",
+    "y2025": 545,
+    "y2026": 562,
+    "pct_change": 3.12
+  },
+  {
+    "district_name": "Горгаз",
+    "y2025": 836,
+    "y2026": 859,
+    "pct_change": 2.75
+  },
+  {
+    "district_name": "ДСК",
+    "y2025": 532,
+    "y2026": 543,
+    "pct_change": 2.07
+  },
+  {
+    "district_name": "Кирпичный",
+    "y2025": 334,
+    "y2026": 334,
+    "pct_change": 0.0
+  },
+  {
+    "district_name": "Космос",
+    "y2025": 748,
+    "y2026": 737,
+    "pct_change": -1.47
+  },
+  {
+    "district_name": "5/2",
+    "y2025": 918,
+    "y2026": 833,
+    "pct_change": -9.26
+  },
+  {
+    "district_name": "5/1",
+    "y2025": 943,
+    "y2026": 834,
+    "pct_change": -11.56
+  }
+]

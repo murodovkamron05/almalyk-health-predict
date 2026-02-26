@@ -1,0 +1,106 @@
+[
+  {
+    "district_id": 1,
+    "district_name": "Горгаз",
+    "population_2021": 20000,
+    "density_class": 3,
+    "eco_class": 3,
+    "water_class": 2
+  },
+  {
+    "district_id": 2,
+    "district_name": "Радуга",
+    "population_2021": 16000,
+    "density_class": 2,
+    "eco_class": 2,
+    "water_class": 2
+  },
+  {
+    "district_id": 3,
+    "district_name": "Космос",
+    "population_2021": 19000,
+    "density_class": 3,
+    "eco_class": 2,
+    "water_class": 2
+  },
+  {
+    "district_id": 4,
+    "district_name": "Телеграф",
+    "population_2021": 13000,
+    "density_class": 2,
+    "eco_class": 2,
+    "water_class": 2
+  },
+  {
+    "district_id": 5,
+    "district_name": "Цилина",
+    "population_2021": 15000,
+    "density_class": 2,
+    "eco_class": 2,
+    "water_class": 2
+  },
+  {
+    "district_id": 6,
+    "district_name": "Айдын",
+    "population_2021": 14000,
+    "density_class": 2,
+    "eco_class": 2,
+    "water_class": 2
+  },
+  {
+    "district_id": 7,
+    "district_name": "5/1",
+    "population_2021": 23000,
+    "density_class": 3,
+    "eco_class": 2,
+    "water_class": 2
+  },
+  {
+    "district_id": 8,
+    "district_name": "5/2",
+    "population_2021": 22000,
+    "density_class": 3,
+    "eco_class": 2,
+    "water_class": 2
+  },
+  {
+    "district_id": 9,
+    "district_name": "5/3",
+    "population_2021": 21000,
+    "density_class": 3,
+    "eco_class": 2,
+    "water_class": 2
+  },
+  {
+    "district_id": 10,
+    "district_name": "Кирпичный",
+    "population_2021": 10000,
+    "density_class": 1,
+    "eco_class": 1,
+    "water_class": 2
+  },
+  {
+    "district_id": 11,
+    "district_name": "Интернат",
+    "population_2021": 8000,
+    "density_class": 1,
+    "eco_class": 1,
+    "water_class": 2
+  },
+  {
+    "district_id": 12,
+    "district_name": "67 район",
+    "population_2021": 17000,
+    "density_class": 2,
+    "eco_class": 3,
+    "water_class": 2
+  },
+  {
+    "district_id": 13,
+    "district_name": "ДСК",
+    "population_2021": 12000,
+    "density_class": 2,
+    "eco_class": 3,
+    "water_class": 2
+  }
+]
